@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Hi Crush Kita Part 2</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      margin-top: 50px;
+    }
+    button {
+      font-size: 18px;
+      padding: 10px 20px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <h1>hi, crush kita part 2</h1>
+
+  <!-- Audio element -->
+  <audio id="myAudio" src="https://raw.githubusercontent.com/saint6767-w/w/e7d3a128068c666da866972bcf5ccb57ae2b13a8/ssstik.io_1770993976464.mp3" preload="auto" playsinline></audio>
+
+  <!-- Play button -->
+  <button id="playBtn">▶ Play Music</button>
+  <button id="pauseBtn">⏸ Pause Music</button>
+
+  <script>
+    const audio = document.getElementById('myAudio');
+    const playBtn = document.getElementById('playBtn');
+    const pauseBtn = document.getElementById('pauseBtn');
+
+    playBtn.addEventListener('click', () => {
+      audio.play().catch(error => {
+        console.log("Playback failed:", error);
+      });
+    });
+
+    pauseBtn.addEventListener('click', () => {
+      audio.pause();
+    });
+  </script>
+</body>
+</html>
